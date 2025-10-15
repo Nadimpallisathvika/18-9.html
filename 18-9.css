@@ -1,0 +1,14 @@
+.nav-bar{
+    background-color:aqua;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    height:max-content;
+  }
+  .nav-bar-2{
+    margin-top:5px;
+    background-color:lightgrey;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+  }
